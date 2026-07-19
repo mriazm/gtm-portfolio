@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riaz | GTM Engineer</title>
+<style>
+:root{
+  --bg:#0b0c0e;
+  --panel:#131519;
+  --line:#22262d;
+  --text:#e8eaed;
+  --muted:#9aa1ab;
+  --dim:#6b727c;
+  --accent:#5ce1a6;
+  --accent-dim:#1d3b30;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:820px;margin:0 auto;padding:0 28px}
+
+/* ---------- hero ---------- */
+header{padding:110px 0 80px;border-bottom:1px solid var(--line)}
+.eyebrow{
+  font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:22px;
+}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.05;letter-spacing:-.03em;font-weight:700}
+h1 span{color:var(--dim)}
+.thesis{
+  margin-top:32px;font-size:19px;color:var(--muted);max-width:640px;
+}
+.thesis strong{color:var(--text);font-weight:600}
+.contact{margin-top:38px;display:flex;flex-wrap:wrap;gap:10px}
+.contact a{
+  font-size:13px;color:var(--muted);text-decoration:none;
+  border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+  transition:.2s;
+}
+.contact a:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ---------- sections ---------- */
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+.label{
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--dim);font-weight:600;margin-bottom:34px;
+}
+h2{font-size:31px;letter-spacing:-.02em;line-height:1.2;font-weight:700}
+.sub{color:var(--dim);font-size:14px;margin-top:8px;letter-spacing:.01em}
+
+/* ---------- case study ---------- */
+.case + .case{margin-top:82px;padding-top:82px;border-top:1px solid var(--line)}
+.metrics{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 8px}
+.metric{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:16px 20px;flex:1 1 190px;
+}
+.metric .n{font-size:24px;font-weight:700;letter-spacing:-.02em;color:var(--accent)}
+.metric .t{font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+
+.block{margin-top:34px}
+.block h3{
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--dim);font-weight:600;margin-bottom:12px;
+}
+.block p{color:var(--muted);font-size:16px}
+.block p + p{margin-top:14px}
+.block strong{color:var(--text);font-weight:600}
+
+ul.build{list-style:none;margin-top:6px}
+ul.build li{
+  position:relative;padding-left:20px;margin-top:13px;
+  color:var(--muted);font-size:16px;
+}
+ul.build li:before{
+  content:"";position:absolute;left:0;top:11px;
+  width:6px;height:6px;border-radius:50%;background:var(--accent-dim);
+  border:1px solid var(--accent);
+}
+ul.build b{color:var(--text);font-weight:600}
+
+.callout{
+  margin-top:34px;background:var(--panel);
+  border:1px solid var(--line);border-left:2px solid var(--accent);
+  border-radius:0 10px 10px 0;padding:26px 28px;
+}
+.callout h3{
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:14px;
+}
+.callout p{color:var(--muted);font-size:15.5px}
+.callout p + p{margin-top:13px}
+.principle{
+  margin-top:18px;padding-top:16px;border-top:1px solid var(--line);
+  color:var(--text);font-weight:600;font-size:15.5px;
+}
+
+/* ---------- stack ---------- */
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px}
+.stack h4{font-size:13px;color:var(--text);font-weight:600;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{
+  font-size:12.5px;color:var(--muted);background:var(--panel);
+  border:1px solid var(--line);border-radius:6px;padding:5px 11px;
+}
+
+/* ---------- experience ---------- */
+.job{padding:26px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:none;padding-top:0}
+.job .role{font-size:17px;font-weight:600}
+.job .meta{font-size:13.5px;color:var(--dim);margin:3px 0 10px}
+.job p{color:var(--muted);font-size:15.5px}
+
+/* ---------- close ---------- */
+.close{padding:88px 0;border:none}
+.close p{font-size:22px;line-height:1.5;color:var(--muted);max-width:660px}
+.close strong{color:var(--text);font-weight:600}
+footer{padding:0 0 80px;color:var(--dim);font-size:13px}
+
+@media print{
+  body{background:#fff;color:#111}
+  .metric,.callout,.tag{background:#f6f7f8}
+  a{color:#111}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">GTM Engineer</div>
+  <h1>I build revenue systems.<br><span>Not campaigns.</span></h1>
+  <p class="thesis">
+    Two companies run their main acquisition channel on systems I built. One outbound, one organic.
+    Both replaced work that would otherwise need a team, and <strong>both are still running.</strong>
+  </p>
+  <div class="contact">
+    <a href="mailto:riazmustafa251@gmail.com">riazmustafa251@gmail.com</a>
+  </div>
+</header>
+
+<section>
+  <div class="label">About</div>
+  <p class="thesis" style="margin-top:0;font-size:17px">
+    I work at the point where go-to-market turns into an engineering problem. Sourcing and
+    enrichment, AI personalisation, CRM architecture, automated distribution. I don't operate other
+    people's stacks. I design the motion first, then build whatever that motion needs. What I'm
+    after now is a role where I own a channel and the number attached to it.
+  </p>
+</section>
+
+<!-- ============ CASE STUDY 1 ============ -->
+<section>
+  <div class="label">Selected Work / 01</div>
+
+  <div class="case">
+    <h2>Revantis Trail Blazer</h2>
+    <div class="sub">End-to-end outbound acquisition system · Salesforce consultancy (under NDA)</div>
+
+    <div class="metrics">
+      <div class="metric"><div class="n">3+ deals</div><div class="t">closed per quarter, sourced entirely by the system</div></div>
+      <div class="metric"><div class="n">24/7</div><div class="t">autonomous intent monitoring across target accounts</div></div>
+      <div class="metric"><div class="n">Full funnel</div><div class="t">sourcing to enrichment to outreach to CRM, owned end to end</div></div>
+    </div>
+
+    <div class="block">
+      <h3>The problem</h3>
+      <p>A Salesforce consultancy with large deal sizes and no reliable way to source them. Pipeline
+      came from referrals and founder networking, which made it unpredictable and impossible to
+      forecast against.</p>
+    </div>
+
+    <div class="block">
+      <h3>What I built</h3>
+      <ul class="build">
+        <li><b>Intent-signal agents.</b> AI agents that watch public signals around target accounts
+        continuously: hiring activity, role postings, executive commentary, company announcements.
+        The output is a live read on what an account is actually dealing with right now.</li>
+        <li><b>AI personalisation layer.</b> Copy generated per prospect against those signals, so
+        relevance holds up as volume goes up.</li>
+        <li><b>Multi-channel sequencing.</b> Follow-up logic across channels, triggered by the state
+        of the account rather than a fixed calendar.</li>
+        <li><b>Salesforce integration.</b> Prospects and interactions sync into the CRM and fire
+        downstream workflow, so the sales team works a live pipeline instead of a spreadsheet.</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <h3>The decision that changed the system</h3>
+      <p>The first build was volume-first. Find everyone matching the ICP, sequence them, repeat.
+      That playbook is dying. A thousand generic emails a day now performs worse than a handful of
+      informed ones, because buyers have worked out that spray costs nothing to send.</p>
+      <p>So I inverted it. Instead of scaling send volume, I scaled <strong>research</strong> volume.
+      Outreach only fires when there's an observable reason to reach out, and the copy speaks to
+      that specific situation.</p>
+      <p class="principle">Principle: don't scale the send. Scale the reason to send.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASE STUDY 2 ============ -->
+<section>
+  <div class="label">Selected Work / 02</div>
+
+  <div class="case">
+    <h2>ParfumDistrict Content Engine</h2>
+    <div class="sub">Automated organic acquisition · Fragrance e-commerce</div>
+
+    <div class="metrics">
+      <div class="metric"><div class="n">£10,000+/day</div><div class="t">in sales supported, as the brand's sole acquisition channel</div></div>
+      <div class="metric"><div class="n">20 posts/day</div><div class="t">generated and scheduled with no manual step</div></div>
+      <div class="metric"><div class="n">£0</div><div class="t">paid media spend, so CAC is engineering time</div></div>
+    </div>
+
+    <div class="block">
+      <h3>The problem</h3>
+      <p>A fragrance brand that needed steady top-of-funnel volume with no paid budget and no content
+      team. Organic social rewards volume, and volume is the thing people are worst at sustaining.</p>
+    </div>
+
+    <div class="block">
+      <h3>What I built</h3>
+      <ul class="build">
+        <li><b>Generative rendering engine.</b> Builds 20 carousels a day from a live product image
+        library across several native formats: tier lists, progression ladders, hook-led product
+        sets. The account never settles into one template.</li>
+        <li><b>Conversion layer.</b> Offer CTAs placed at a tested slide position in every carousel,
+        so reach becomes a funnel rather than an audience.</li>
+        <li><b>Distribution scheduling.</b> 20 posting slots a day with enforced spacing, tuned to
+        spread distribution across the full active window.</li>
+        <li><b>Config-driven strategy.</b> Brand, formats, offer, cadence and reference accounts all
+        live in config, so the strategy can change without touching the pipeline.</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <h3>The decision that changed the system</h3>
+      <p>Received wisdom says posting 20 times a day will kill your account. That misreads the
+      mechanism. Algorithms don't punish frequency, they punish repetition and low quality, because
+      both lose viewer attention. Frequency is just the symptom people notice.</p>
+      <p>So variety came first and volume came second. I tested formats and CTA placement against
+      real performance, kept what worked, and scaled that.</p>
+      <p class="principle">Principle: volume isn't the risk. Undifferentiated volume is.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section>
+  <div class="label">Stack</div>
+  <div class="stack">
+    <div>
+      <h4>Build</h4>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">LLM APIs</span>
+        <span class="tag">AI agents</span><span class="tag">Automation pipelines</span>
+        <span class="tag">Image generation / compositing</span><span class="tag">JSON-driven config</span>
+      </div>
+    </div>
+    <div>
+      <h4>GTM</h4>
+      <div class="tags">
+        <span class="tag">Salesforce</span><span class="tag">Lead sourcing &amp; enrichment</span>
+        <span class="tag">Intent-signal research</span><span class="tag">Multi-channel sequencing</span>
+        <span class="tag">Outbound copywriting</span><span class="tag">ICP definition</span>
+      </div>
+    </div>
+    <div>
+      <h4>Growth</h4>
+      <div class="tags">
+        <span class="tag">Organic social systems</span><span class="tag">TikTok distribution</span>
+        <span class="tag">CRO / offer testing</span><span class="tag">Performance analysis</span>
+        <span class="tag">E-commerce funnels</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section>
+  <div class="label">Experience</div>
+
+  <div class="job">
+    <div class="role">GTM Engineer</div>
+    <div class="meta">ParfumDistrict</div>
+    <p>Own the brand's acquisition function. Built and run the automated content system that is
+    currently its only advertising channel, supporting over £10,000 a day in sales at zero media
+    cost.</p>
+  </div>
+
+  <div class="job">
+    <div class="role">GTM Engineer</div>
+    <div class="meta">Salesforce consultancy, name withheld</div>
+    <p>Built the outbound acquisition system the business now runs on, covering sourcing,
+    enrichment, AI personalisation and Salesforce integration. It currently produces at least three
+    closed deals a quarter.</p>
+  </div>
+</section>
+
+<!-- ============ CLOSE ============ -->
+<section class="close">
+  <div class="label">The thread</div>
+  <p>Most GTM problems get framed as volume problems. Usually they're
+  <strong>differentiation problems wearing a volume costume.</strong> Both systems I've built scale
+  hard, but they scale the part that earns attention rather than the part that spends it.</p>
+</section>
+
+<footer>Riaz · GTM Engineer · <a href="mailto:riazmustafa251@gmail.com" style="color:var(--muted)">riazmustafa251@gmail.com</a></footer>
+
+</div>
+</body>
+</html>
